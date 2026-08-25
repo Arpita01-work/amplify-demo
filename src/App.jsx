@@ -16,7 +16,7 @@ function App() {
         <div className="info">
           <div>
             <span>Student</span>
-            <strong>Arpita Patil</strong>
+            <strong>Apeksha Patil</strong>
           </div>
           <div>
             <span>Service</span>
